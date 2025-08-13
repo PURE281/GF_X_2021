@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UnityProject\\GF_X_2021\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\UnityProject\\GF_X_2021\\Library\\PackageCache\\com.code-philosophy.hybridclr@73654e76d2\\Editor\\BuildProcessors\\PatchScriptingAssemblyList.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.code-philosophy.hybridclr@73654e76d2\\Editor\\BuildProcessors\\PatchScriptingAssemblyList.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA61025A-9FC6-7D60-E620-1686B9CBE25F}|Hotfix.csproj|E:\\UnityProject\\GF_X_2021\\assets\\aaagame\\scripts\\demo\\jobsphysics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA61025A-9FC6-7D60-E620-1686B9CBE25F}|Hotfix.csproj|solutionrelative:assets\\aaagame\\scripts\\demo\\jobsphysics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA61025A-9FC6-7D60-E620-1686B9CBE25F}|Hotfix.csproj|E:\\UnityProject\\GF_X_2021\\assets\\aaagame\\scripts\\entity\\playerentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA61025A-9FC6-7D60-E620-1686B9CBE25F}|Hotfix.csproj|solutionrelative:assets\\aaagame\\scripts\\entity\\playerentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA61025A-9FC6-7D60-E620-1686B9CBE25F}|Hotfix.csproj|E:\\UnityProject\\GF_X_2021\\assets\\aaagame\\scripts\\demo\\combatunitentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA61025A-9FC6-7D60-E620-1686B9CBE25F}|Hotfix.csproj|solutionrelative:assets\\aaagame\\scripts\\demo\\combatunitentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E54DE74A-D46B-0713-6258-F14C7F5A6118}|Hotfix.Player.csproj|E:\\UnityProject\\GF_X_2021\\assets\\aaagame\\scripts\\common\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E54DE74A-D46B-0713-6258-F14C7F5A6118}|Hotfix.Player.csproj|solutionrelative:assets\\aaagame\\scripts\\common\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{546A6818-DBDA-E7FB-ED76-B8A7168ECCBF}|Builtin.Runtime.csproj|E:\\UnityProject\\GF_X_2021\\assets\\aaagame\\scriptsbuiltin\\runtime\\procedures\\loadhotfixdllprocedure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{546A6818-DBDA-E7FB-ED76-B8A7168ECCBF}|Builtin.Runtime.csproj|solutionrelative:assets\\aaagame\\scriptsbuiltin\\runtime\\procedures\\loadhotfixdllprocedure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B081BB58-EE86-573A-1A34-775C1ABEBB53}|GameFramework.csproj|E:\\UnityProject\\GF_X_2021\\assets\\plugins\\unitygameframework\\gameframework\\procedure\\procedurebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B081BB58-EE86-573A-1A34-775C1ABEBB53}|GameFramework.csproj|solutionrelative:assets\\plugins\\unitygameframework\\gameframework\\procedure\\procedurebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96827CFA-713E-E5E0-86F8-B3D8A274217B}|Assembly-CSharp-Editor.csproj|E:\\UnityProject\\GF_X_2021\\assets\\aaagame\\scriptsbuiltin\\editor\\editortools\\appbuildeidtor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96827CFA-713E-E5E0-86F8-B3D8A274217B}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\aaagame\\scriptsbuiltin\\editor\\editortools\\appbuildeidtor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E54DE74A-D46B-0713-6258-F14C7F5A6118}|Hotfix.Player.csproj|E:\\UnityProject\\GF_X_2021\\assets\\aaagame\\scripts\\datamodel\\playerdatamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E54DE74A-D46B-0713-6258-F14C7F5A6118}|Hotfix.Player.csproj|solutionrelative:assets\\aaagame\\scripts\\datamodel\\playerdatamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96827CFA-713E-E5E0-86F8-B3D8A274217B}|Assembly-CSharp-Editor.csproj|E:\\UnityProject\\GF_X_2021\\assets\\aaagame\\scriptsbuiltin\\editor\\common\\rightclickmemus\\rightclickmenuextension.spriteatlastools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96827CFA-713E-E5E0-86F8-B3D8A274217B}|Assembly-CSharp-Editor.csproj|solutionrelative:assets\\aaagame\\scriptsbuiltin\\editor\\common\\rightclickmemus\\rightclickmenuextension.spriteatlastools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{546A6818-DBDA-E7FB-ED76-B8A7168ECCBF}|Builtin.Runtime.csproj|E:\\UnityProject\\GF_X_2021\\assets\\aaagame\\scriptsbuiltin\\runtime\\gfhelper\\newtonsoftjsonhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{546A6818-DBDA-E7FB-ED76-B8A7168ECCBF}|Builtin.Runtime.csproj|solutionrelative:assets\\aaagame\\scriptsbuiltin\\runtime\\gfhelper\\newtonsoftjsonhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{5a4e9529-b6a0-46b5-be4f-0f0b239bc0eb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatchScriptingAssemblyList.cs",
+              "DocumentMoniker": "E:\\UnityProject\\GF_X_2021\\Library\\PackageCache\\com.code-philosophy.hybridclr@73654e76d2\\Editor\\BuildProcessors\\PatchScriptingAssemblyList.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.code-philosophy.hybridclr@73654e76d2\\Editor\\BuildProcessors\\PatchScriptingAssemblyList.cs",
+              "ToolTip": "E:\\UnityProject\\GF_X_2021\\Library\\PackageCache\\com.code-philosophy.hybridclr@73654e76d2\\Editor\\BuildProcessors\\PatchScriptingAssemblyList.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.code-philosophy.hybridclr@73654e76d2\\Editor\\BuildProcessors\\PatchScriptingAssemblyList.cs",
+              "ViewState": "AQIAAFsAAAAAAAAAAAAAAFoAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T10:58:49.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerEntity.cs",
+              "DocumentMoniker": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\Scripts\\Entity\\PlayerEntity.cs",
+              "RelativeDocumentMoniker": "Assets\\AAAGame\\Scripts\\Entity\\PlayerEntity.cs",
+              "ToolTip": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\Scripts\\Entity\\PlayerEntity.cs",
+              "RelativeToolTip": "Assets\\AAAGame\\Scripts\\Entity\\PlayerEntity.cs",
+              "ViewState": "AQIAAH0AAAAAAAAAAAAkwIkAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T10:19:55.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JobsPhysics.cs",
+              "DocumentMoniker": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\Scripts\\Demo\\JobsPhysics.cs",
+              "RelativeDocumentMoniker": "Assets\\AAAGame\\Scripts\\Demo\\JobsPhysics.cs",
+              "ToolTip": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\Scripts\\Demo\\JobsPhysics.cs",
+              "RelativeToolTip": "Assets\\AAAGame\\Scripts\\Demo\\JobsPhysics.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T08:32:09.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CombatUnitEntity.cs",
+              "DocumentMoniker": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\Scripts\\Demo\\CombatUnitEntity.cs",
+              "RelativeDocumentMoniker": "Assets\\AAAGame\\Scripts\\Demo\\CombatUnitEntity.cs",
+              "ToolTip": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\Scripts\\Demo\\CombatUnitEntity.cs",
+              "RelativeToolTip": "Assets\\AAAGame\\Scripts\\Demo\\CombatUnitEntity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T08:30:53.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProcedureBase.cs",
+              "DocumentMoniker": "E:\\UnityProject\\GF_X_2021\\Assets\\Plugins\\UnityGameFramework\\GameFramework\\Procedure\\ProcedureBase.cs",
+              "RelativeDocumentMoniker": "Assets\\Plugins\\UnityGameFramework\\GameFramework\\Procedure\\ProcedureBase.cs",
+              "ToolTip": "E:\\UnityProject\\GF_X_2021\\Assets\\Plugins\\UnityGameFramework\\GameFramework\\Procedure\\ProcedureBase.cs",
+              "RelativeToolTip": "Assets\\Plugins\\UnityGameFramework\\GameFramework\\Procedure\\ProcedureBase.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T08:15:11.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppBuildEidtor.cs",
+              "DocumentMoniker": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\ScriptsBuiltin\\Editor\\EditorTools\\AppBuildEidtor.cs",
+              "RelativeDocumentMoniker": "Assets\\AAAGame\\ScriptsBuiltin\\Editor\\EditorTools\\AppBuildEidtor.cs",
+              "ToolTip": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\ScriptsBuiltin\\Editor\\EditorTools\\AppBuildEidtor.cs",
+              "RelativeToolTip": "Assets\\AAAGame\\ScriptsBuiltin\\Editor\\EditorTools\\AppBuildEidtor.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAmwA0AAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T07:59:34.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoadHotfixDllProcedure.cs",
+              "DocumentMoniker": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\ScriptsBuiltin\\Runtime\\Procedures\\LoadHotfixDllProcedure.cs",
+              "RelativeDocumentMoniker": "Assets\\AAAGame\\ScriptsBuiltin\\Runtime\\Procedures\\LoadHotfixDllProcedure.cs",
+              "ToolTip": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\ScriptsBuiltin\\Runtime\\Procedures\\LoadHotfixDllProcedure.cs",
+              "RelativeToolTip": "Assets\\AAAGame\\ScriptsBuiltin\\Runtime\\Procedures\\LoadHotfixDllProcedure.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T07:55:07.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PlayerDataModel.cs",
+              "DocumentMoniker": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\Scripts\\DataModel\\PlayerDataModel.cs",
+              "RelativeDocumentMoniker": "Assets\\AAAGame\\Scripts\\DataModel\\PlayerDataModel.cs",
+              "ToolTip": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\Scripts\\DataModel\\PlayerDataModel.cs",
+              "RelativeToolTip": "Assets\\AAAGame\\Scripts\\DataModel\\PlayerDataModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T07:37:44.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RightClickMenuExtension.SpriteAtlasTools.cs",
+              "DocumentMoniker": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\ScriptsBuiltin\\Editor\\Common\\RightClickMemus\\RightClickMenuExtension.SpriteAtlasTools.cs",
+              "RelativeDocumentMoniker": "Assets\\AAAGame\\ScriptsBuiltin\\Editor\\Common\\RightClickMemus\\RightClickMenuExtension.SpriteAtlasTools.cs",
+              "ToolTip": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\ScriptsBuiltin\\Editor\\Common\\RightClickMemus\\RightClickMenuExtension.SpriteAtlasTools.cs",
+              "RelativeToolTip": "Assets\\AAAGame\\ScriptsBuiltin\\Editor\\Common\\RightClickMemus\\RightClickMenuExtension.SpriteAtlasTools.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAP0AAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T07:29:24.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CameraController.cs",
+              "DocumentMoniker": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\Scripts\\Common\\CameraController.cs",
+              "RelativeDocumentMoniker": "Assets\\AAAGame\\Scripts\\Common\\CameraController.cs",
+              "ToolTip": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\Scripts\\Common\\CameraController.cs",
+              "RelativeToolTip": "Assets\\AAAGame\\Scripts\\Common\\CameraController.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAvwDEAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T07:29:12.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NewtonsoftJsonHelper.cs",
+              "DocumentMoniker": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\ScriptsBuiltin\\Runtime\\GFHelper\\NewtonsoftJsonHelper.cs",
+              "RelativeDocumentMoniker": "Assets\\AAAGame\\ScriptsBuiltin\\Runtime\\GFHelper\\NewtonsoftJsonHelper.cs",
+              "ToolTip": "E:\\UnityProject\\GF_X_2021\\Assets\\AAAGame\\ScriptsBuiltin\\Runtime\\GFHelper\\NewtonsoftJsonHelper.cs",
+              "RelativeToolTip": "Assets\\AAAGame\\ScriptsBuiltin\\Runtime\\GFHelper\\NewtonsoftJsonHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T07:28:32.165Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
